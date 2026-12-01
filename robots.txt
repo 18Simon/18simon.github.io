@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://18simon.github.io/sitemap.xml
+Sitemap: https://bauernschnapsen.eu/sitemap.xml
